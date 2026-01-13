@@ -1,0 +1,20 @@
+body {
+  background-color: #f4f6f9;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+.contacto.active {
+  background-color: #d1ecf1;
+}
+
+.ingreso {
+  color: green;
+}
+
+.egreso {
+  color: red;
+}
